@@ -1,0 +1,9 @@
+{
+  "id": "member-mock",
+  "name": "Member Mock Plugin",
+  "version": "0.1.0",
+  "runtime": {
+    "entry": "./src/index.js"
+  },
+  "skills": ["./skills"]
+}
